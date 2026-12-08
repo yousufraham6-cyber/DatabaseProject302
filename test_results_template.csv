@@ -1,0 +1,11 @@
+Test ID,Test description,Expected result,Actual result (fill after execution),Pass/Fail,Date,Tester,Screenshot filename
+T1,Valid admin login,Admin dashboard loads,,,,,
+T2,Valid student login,Student dashboard loads,,,,,
+T3,Student attempts admin page,Access denied,,,,,
+T4,Register in available active section,Registration inserted and seats decrease,,,,,
+T5,Duplicate registration,Duplicate rejected,,,,,
+T6,Register in full section,Trigger rejects registration,,,,,
+T7,Drop registration,Enrolled counter decreases,,,,,
+T8,Duplicate email or invalid credit,UNIQUE or CHECK rejects row,,,,,
+T9,Invalid CSRF token,Request rejected,,,,,
+T10,SQL injection attempt,Input treated as data and login fails,,,,,
